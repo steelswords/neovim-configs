@@ -110,7 +110,7 @@ require('customkeybindings')
 require('cheatsheet')
 require('ascii')
 
-require('llm')
+--require('llm')
 if hostname ~= "vivint-laptop" then
     require('llm-home')
 end
